@@ -1,0 +1,11 @@
+{
+  "file": "ista_net_2d.pt",
+  "checkpoint_sha256": "6941458c924ca4a37d0914767e1e387f2f62d1bc5646c02726fbc873626774f2",
+  "model_state_sha256": "1dd061770c237e6707590dd42c3d948d4514fca5313dc983e7fcc3692d42c636",
+  "selected_epoch": 29,
+  "parameters": 177156,
+  "training": "384 labeled simulated scenes; validation64; test96; no measured data",
+  "architecture": "9 phases, 32 features, 3x3 kernels, complex64 [B,Z,X]",
+  "trained_range_m": 0.6143103952815643,
+  "file_unchanged_from_original_experiment": true
+}

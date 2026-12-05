@@ -1,0 +1,37 @@
+# 仅用于训练/评测流程冒烟验证；不是已发布权重的网络/几何配置。
+seed: 20261205
+geometry:
+  grid_size: 32
+  physical_shape: [24, 28]
+  range_m: 0.6143103952815643
+  frequency_hz: 78800000000.0
+  dx_m: 0.001
+  dz_m: 0.002
+  x_offset_m: 0.0
+  z_offset_m: 0.0
+model:
+  phases: 3
+  features: 8
+  kernel_size: 3
+  threshold_init: 0.01
+  step_fraction_init: 0.5
+  initialization: identity_perturbed
+dataset:
+  counts: {train: 6, validation: 3, test: 3}
+  seeds: {train: 2026120501, validation: 2026120502, test: 2026120503}
+  roi_x_m: [-0.014, 0.014]
+  roi_z_m: [-0.024, 0.024]
+  kinds: [points]
+  snr_db_range: [15.0, 30.0]
+  normalization: measured_adjoint_peak
+training:
+  epochs: 2
+  batch_size: 2
+  learning_rate: 0.0001
+  symmetry_weight: 0.001
+  shuffle_seed: 2026120504
+  early_stop_patience: 8
+  max_seconds: 600
+evaluation:
+  ista_iterations: 200
+  ista_lambda_relative: 0.01

@@ -1,0 +1,9 @@
+name: ComplexValue
+channels:
+  - defaults
+dependencies:
+  - python=3.8.17
+  - pip=23.2.1
+  - setuptools=68.0.0
+  - pip:
+      - -r requirements.txt

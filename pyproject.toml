@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sar-ista-net"
+version = "1.0.0"
+description = "Supervised ISTA-Net for complex 2D near-field radar imaging"
+requires-python = ">=3.8"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = ["torch==2.0.1+cu118", "numpy==1.23.5", "matplotlib==3.7.2", "h5py==3.11.0", "PyYAML==6.0.1"]
+
+[tool.setuptools.packages.find]
+include = ["sar_ista_net*"]
+
+[tool.black]
+target-version = ["py38"]
+line-length = 100

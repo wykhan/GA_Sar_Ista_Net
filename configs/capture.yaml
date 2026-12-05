@@ -1,0 +1,8 @@
+# 3DRIED Hammer 原始采集的固定解释协议；MAT 文件通过命令行指定。
+rx_index: 0                  # Python 0 = MATLAB Rx1
+motion_error_samples: 43
+serpentine_correct: true
+range_fft_size: 256
+sample_rate_hz: 5000000.0
+chirp_slope_hz_s: 70295000000000.0
+instrument_delay_s: 6.2516e-10

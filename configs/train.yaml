@@ -1,0 +1,38 @@
+# 所有长度为米，频率为 Hz；图像/测量轴统一为 [batch, z, x]。
+seed: 20261205
+geometry:
+  grid_size: 512
+  physical_shape: [200, 407]
+  range_m: 0.6143103952815643
+  frequency_hz: 78800000000.0
+  dx_m: 0.001
+  dz_m: 0.002
+  x_offset_m: -0.05
+  z_offset_m: 0.12
+model:
+  phases: 9
+  features: 32
+  kernel_size: 3
+  threshold_init: 0.01
+  step_fraction_init: 0.5
+  initialization: identity_perturbed
+dataset:
+  counts: {train: 384, validation: 64, test: 96}
+  seeds: {train: 2026120501, validation: 2026120502, test: 2026120503}
+  roi_x_m: [-0.20, 0.15]
+  roi_z_m: [-0.10, 0.30]
+  kinds: [points, segments, shapes]
+  snr_db_range: [15.0, 30.0]
+  normalization: measured_adjoint_peak
+training:
+  epochs: 30
+  batch_size: 2
+  learning_rate: 0.0001
+  symmetry_weight: 0.001
+  shuffle_seed: 2026120504
+  early_stop_patience: 8
+  max_seconds: 3600
+evaluation:
+  ista_iterations: 200
+  ista_lambda_relative: 0.01
+  roi_m: [-0.25, 0.25, -0.25, 0.25]

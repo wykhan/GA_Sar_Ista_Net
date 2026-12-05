@@ -1,0 +1,169 @@
+{
+  "unit_tests": {
+    "passed": 10
+  },
+  "cuda_training_smoke": {
+    "status": "TRAINING_COMPLETED",
+    "completed_epochs": 2,
+    "best_epoch": 2,
+    "best_validation_complex_nmse": 0.7314266363779703,
+    "initial_validation": {
+      "overall": {
+        "count": 3,
+        "complex_nmse": 0.7747768561045328,
+        "complex_nmse_median": 0.7896782159805298,
+        "amplitude_nmse": 0.7406532168388367,
+        "amplitude_nmse_median": 0.7324292063713074,
+        "observed_relative_residual": 5.751285870869954,
+        "observed_relative_residual_median": 5.238264560699463
+      },
+      "by_kind": {
+        "points": {
+          "count": 1,
+          "complex_nmse": 0.7330362200737,
+          "complex_nmse_median": 0.7330362200737,
+          "amplitude_nmse": 0.7324292063713074,
+          "amplitude_nmse_median": 0.7324292063713074,
+          "observed_relative_residual": 2.157545566558838,
+          "observed_relative_residual_median": 2.157545566558838
+        },
+        "segments": {
+          "count": 1,
+          "complex_nmse": 0.7896782159805298,
+          "complex_nmse_median": 0.7896782159805298,
+          "amplitude_nmse": 0.7322931289672852,
+          "amplitude_nmse_median": 0.7322931289672852,
+          "observed_relative_residual": 5.238264560699463,
+          "observed_relative_residual_median": 5.238264560699463
+        },
+        "shapes": {
+          "count": 1,
+          "complex_nmse": 0.8016161322593689,
+          "complex_nmse_median": 0.8016161322593689,
+          "amplitude_nmse": 0.7572373151779175,
+          "amplitude_nmse_median": 0.7572373151779175,
+          "observed_relative_residual": 9.858047485351562,
+          "observed_relative_residual_median": 9.858047485351562
+        }
+      }
+    },
+    "model_parameters": 177156,
+    "training_seconds": 1.1236746200011112,
+    "checkpoint_sha256": "d57efef3f3aa1f7d36e5d4b08b720966970a71d221f610636b8e734e1489e6f3",
+    "test_data_used": false,
+    "real_data_used_for_training": false
+  },
+  "hammer_all_slices_regression": [
+    {
+      "case": 1,
+      "method": "rma",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 1,
+      "method": "ista",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 1,
+      "method": "ista_net",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 2,
+      "method": "rma",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 2,
+      "method": "ista",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 2,
+      "method": "ista_net",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 4,
+      "method": "rma",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 4,
+      "method": "ista",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    },
+    {
+      "case": 4,
+      "method": "ista_net",
+      "all_13_slices_relative_error": 0.0,
+      "max_abs_difference": 0.0
+    }
+  ],
+  "hammer_metric_max_abs_difference": {
+    "entropy_nats": 0.0,
+    "intensity_contrast": 0.0,
+    "observed_relative_residual": 1.1920928955078125e-07
+  },
+  "hammer_metric_rows": 252,
+  "hammer_cases": [
+    {
+      "case": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "case": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "case": 3,
+      "status": "SKIPPED_INCOMPLETE_CAPTURE",
+      "reason": "帧数 77853，完整孔径需要 81443：/home/superws/dataset/3DRIED/Hammer/Hammer (3)/output_rawdata.mat"
+    },
+    {
+      "case": 4,
+      "status": "COMPLETED"
+    }
+  ],
+  "pretrained_weights_unchanged": true,
+  "synthetic_96_scene_regression": {
+    "rma": {
+      "count": 96,
+      "complex_nmse": 0.32883051041668904,
+      "max_metric_difference": 0.0
+    },
+    "ista": {
+      "count": 96,
+      "complex_nmse": 0.7042674981057644,
+      "max_metric_difference": 0.0
+    },
+    "ista_net": {
+      "count": 96,
+      "complex_nmse": 0.09558119992895324,
+      "max_metric_difference": 0.0
+    }
+  },
+  "environment": {
+    "python": "3.8.17",
+    "torch": "2.0.1+cu118",
+    "numpy": "1.23.5",
+    "h5py": "3.11.0",
+    "matplotlib": "3.7.2",
+    "PyYAML": "6.0.1",
+    "cuda_build": "11.8",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "deterministic_algorithms": true,
+    "tf32": false
+  },
+  "checkpoint_sha256": "6941458c924ca4a37d0914767e1e387f2f62d1bc5646c02726fbc873626774f2"
+}
