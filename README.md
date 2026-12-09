@@ -7,6 +7,7 @@
 
 - [实验协议、E1/E2定义与复现命令](EXPERIMENT_PROTOCOL.md)
 - [科研实验报告、逐场景数据和对比图表](reports/geometry_exploration/report.md)
+- [下一阶段设计：视角覆盖、有限场景物理核及最小对照](NEXT_STAGE_PROTOCOL.md)
 - 新增入口：`geometry_audit.py`、`run_geometry_experiment.py`、`geometry_diagnostics.py`、
   `summarize_geometry_experiment.py`；继承的网络实现和原发布权重保持不变。
 - 一键复现：`python reproduce_geometry.py --device cuda:0 --output outputs/reproduction`。
