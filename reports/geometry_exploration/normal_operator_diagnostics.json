@@ -1,0 +1,674 @@
+[
+  {
+    "index": 0,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2660835385322571,
+    "best_real_scalar": 0.9051865935325623,
+    "relative_residual_after_best_scalar": 0.2648509740829468
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.32711562514305115,
+    "best_real_scalar": 0.8951169848442078,
+    "relative_residual_after_best_scalar": 0.3271079659461975
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2738382816314697,
+    "best_real_scalar": 0.918540894985199,
+    "relative_residual_after_best_scalar": 0.27375441789627075
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.30473363399505615,
+    "best_real_scalar": 0.9217517971992493,
+    "relative_residual_after_best_scalar": 0.30435916781425476
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.3611263632774353,
+    "best_real_scalar": 0.8205277323722839,
+    "relative_residual_after_best_scalar": 0.3567805588245392
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.26756879687309265,
+    "best_real_scalar": 0.9071463942527771,
+    "relative_residual_after_best_scalar": 0.266613632440567
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.262859046459198,
+    "best_real_scalar": 0.9158616065979004,
+    "relative_residual_after_best_scalar": 0.2623807489871979
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.26271089911460876,
+    "best_real_scalar": 0.9136212468147278,
+    "relative_residual_after_best_scalar": 0.2620700001716614
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2742480933666229,
+    "best_real_scalar": 0.9127114415168762,
+    "relative_residual_after_best_scalar": 0.2739526927471161
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2922630310058594,
+    "best_real_scalar": 0.8713321089744568,
+    "relative_residual_after_best_scalar": 0.28837263584136963
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.29055580496788025,
+    "best_real_scalar": 0.9515874981880188,
+    "relative_residual_after_best_scalar": 0.2882874310016632
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.3122585713863373,
+    "best_real_scalar": 0.9099006652832031,
+    "relative_residual_after_best_scalar": 0.3121628165245056
+  },
+  {
+    "index": 12,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2848668396472931,
+    "best_real_scalar": 0.919849693775177,
+    "relative_residual_after_best_scalar": 0.2848649024963379
+  },
+  {
+    "index": 13,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.25235840678215027,
+    "best_real_scalar": 0.8995223045349121,
+    "relative_residual_after_best_scalar": 0.24923010170459747
+  },
+  {
+    "index": 14,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2964455485343933,
+    "best_real_scalar": 0.8959271907806396,
+    "relative_residual_after_best_scalar": 0.29594242572784424
+  },
+  {
+    "index": 15,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.26247483491897583,
+    "best_real_scalar": 0.9083765745162964,
+    "relative_residual_after_best_scalar": 0.26136118173599243
+  },
+  {
+    "index": 16,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.33588355779647827,
+    "best_real_scalar": 0.886363685131073,
+    "relative_residual_after_best_scalar": 0.3358824551105499
+  },
+  {
+    "index": 17,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.32379263639450073,
+    "best_real_scalar": 0.9232710003852844,
+    "relative_residual_after_best_scalar": 0.3225072920322418
+  },
+  {
+    "index": 18,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2900991439819336,
+    "best_real_scalar": 0.9198198914527893,
+    "relative_residual_after_best_scalar": 0.2900696098804474
+  },
+  {
+    "index": 19,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.23854243755340576,
+    "best_real_scalar": 0.8877753019332886,
+    "relative_residual_after_best_scalar": 0.23070751130580902
+  },
+  {
+    "index": 20,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2870142161846161,
+    "best_real_scalar": 0.8922339081764221,
+    "relative_residual_after_best_scalar": 0.28571587800979614
+  },
+  {
+    "index": 21,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.26120471954345703,
+    "best_real_scalar": 0.8924382925033569,
+    "relative_residual_after_best_scalar": 0.2577098309993744
+  },
+  {
+    "index": 22,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2880638539791107,
+    "best_real_scalar": 0.9149025678634644,
+    "relative_residual_after_best_scalar": 0.28805530071258545
+  },
+  {
+    "index": 23,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2818651795387268,
+    "best_real_scalar": 0.9073916673660278,
+    "relative_residual_after_best_scalar": 0.28152140974998474
+  },
+  {
+    "index": 24,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.25567105412483215,
+    "best_real_scalar": 0.9084689021110535,
+    "relative_residual_after_best_scalar": 0.25414928793907166
+  },
+  {
+    "index": 25,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.3137710988521576,
+    "best_real_scalar": 0.9119744896888733,
+    "relative_residual_after_best_scalar": 0.31358322501182556
+  },
+  {
+    "index": 26,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.28062593936920166,
+    "best_real_scalar": 0.9534550309181213,
+    "relative_residual_after_best_scalar": 0.2787446975708008
+  },
+  {
+    "index": 27,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.31817296147346497,
+    "best_real_scalar": 0.9578748941421509,
+    "relative_residual_after_best_scalar": 0.31272754073143005
+  },
+  {
+    "index": 28,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.260541170835495,
+    "best_real_scalar": 0.9208053350448608,
+    "relative_residual_after_best_scalar": 0.26027095317840576
+  },
+  {
+    "index": 29,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.3186056911945343,
+    "best_real_scalar": 0.908505916595459,
+    "relative_residual_after_best_scalar": 0.3184342682361603
+  },
+  {
+    "index": 30,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.3581233620643616,
+    "best_real_scalar": 0.8814284801483154,
+    "relative_residual_after_best_scalar": 0.357976496219635
+  },
+  {
+    "index": 31,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.26898059248924255,
+    "best_real_scalar": 0.895851194858551,
+    "relative_residual_after_best_scalar": 0.26679643988609314
+  },
+  {
+    "index": 32,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.29888394474983215,
+    "best_real_scalar": 0.9529934525489807,
+    "relative_residual_after_best_scalar": 0.295857697725296
+  },
+  {
+    "index": 33,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.3056686222553253,
+    "best_real_scalar": 0.8976709246635437,
+    "relative_residual_after_best_scalar": 0.30552297830581665
+  },
+  {
+    "index": 34,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.292318195104599,
+    "best_real_scalar": 0.8666201829910278,
+    "relative_residual_after_best_scalar": 0.2874785363674164
+  },
+  {
+    "index": 35,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.26641467213630676,
+    "best_real_scalar": 0.8832033276557922,
+    "relative_residual_after_best_scalar": 0.26166701316833496
+  },
+  {
+    "index": 36,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2780178189277649,
+    "best_real_scalar": 0.883638858795166,
+    "relative_residual_after_best_scalar": 0.2747485339641571
+  },
+  {
+    "index": 37,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.29600200057029724,
+    "best_real_scalar": 0.8733652234077454,
+    "relative_residual_after_best_scalar": 0.29290369153022766
+  },
+  {
+    "index": 38,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.3022057116031647,
+    "best_real_scalar": 0.9306632876396179,
+    "relative_residual_after_best_scalar": 0.30136457085609436
+  },
+  {
+    "index": 39,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2650200426578522,
+    "best_real_scalar": 0.9114890098571777,
+    "relative_residual_after_best_scalar": 0.264313668012619
+  },
+  {
+    "index": 40,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.26645904779434204,
+    "best_real_scalar": 0.896217405796051,
+    "relative_residual_after_best_scalar": 0.264113187789917
+  },
+  {
+    "index": 41,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.28007054328918457,
+    "best_real_scalar": 0.9129220843315125,
+    "relative_residual_after_best_scalar": 0.2799231708049774
+  },
+  {
+    "index": 42,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.30684971809387207,
+    "best_real_scalar": 0.8905338048934937,
+    "relative_residual_after_best_scalar": 0.30641305446624756
+  },
+  {
+    "index": 43,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.28416895866394043,
+    "best_real_scalar": 0.8763757348060608,
+    "relative_residual_after_best_scalar": 0.2802620530128479
+  },
+  {
+    "index": 44,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2768743932247162,
+    "best_real_scalar": 0.8879953622817993,
+    "relative_residual_after_best_scalar": 0.2742156982421875
+  },
+  {
+    "index": 45,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.265809029340744,
+    "best_real_scalar": 0.8919103741645813,
+    "relative_residual_after_best_scalar": 0.26270589232444763
+  },
+  {
+    "index": 46,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.3060089349746704,
+    "best_real_scalar": 0.9304049611091614,
+    "relative_residual_after_best_scalar": 0.3050174415111542
+  },
+  {
+    "index": 47,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.33231472969055176,
+    "best_real_scalar": 0.9502136707305908,
+    "relative_residual_after_best_scalar": 0.3267943859100342
+  },
+  {
+    "index": 48,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.29567626118659973,
+    "best_real_scalar": 0.9435496926307678,
+    "relative_residual_after_best_scalar": 0.2940067648887634
+  },
+  {
+    "index": 49,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.3403092324733734,
+    "best_real_scalar": 0.9036908149719238,
+    "relative_residual_after_best_scalar": 0.3397034704685211
+  },
+  {
+    "index": 50,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.27455684542655945,
+    "best_real_scalar": 0.8840876817703247,
+    "relative_residual_after_best_scalar": 0.2709871828556061
+  },
+  {
+    "index": 51,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.26410728693008423,
+    "best_real_scalar": 0.9000067114830017,
+    "relative_residual_after_best_scalar": 0.2621092200279236
+  },
+  {
+    "index": 52,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.24100631475448608,
+    "best_real_scalar": 0.8958703875541687,
+    "relative_residual_after_best_scalar": 0.23577357828617096
+  },
+  {
+    "index": 53,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.3304983973503113,
+    "best_real_scalar": 0.8648540377616882,
+    "relative_residual_after_best_scalar": 0.3292849063873291
+  },
+  {
+    "index": 54,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.27355054020881653,
+    "best_real_scalar": 0.924373984336853,
+    "relative_residual_after_best_scalar": 0.27354928851127625
+  },
+  {
+    "index": 55,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2436983734369278,
+    "best_real_scalar": 0.8759130239486694,
+    "relative_residual_after_best_scalar": 0.23287111520767212
+  },
+  {
+    "index": 56,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.31299281120300293,
+    "best_real_scalar": 0.91599440574646,
+    "relative_residual_after_best_scalar": 0.31265789270401
+  },
+  {
+    "index": 57,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2904648780822754,
+    "best_real_scalar": 0.9011594653129578,
+    "relative_residual_after_best_scalar": 0.29005807638168335
+  },
+  {
+    "index": 58,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.28345754742622375,
+    "best_real_scalar": 0.8678817749023438,
+    "relative_residual_after_best_scalar": 0.27760419249534607
+  },
+  {
+    "index": 59,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2605748176574707,
+    "best_real_scalar": 0.9128223061561584,
+    "relative_residual_after_best_scalar": 0.25977545976638794
+  },
+  {
+    "index": 60,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2829847037792206,
+    "best_real_scalar": 0.8836020827293396,
+    "relative_residual_after_best_scalar": 0.2802206873893738
+  },
+  {
+    "index": 61,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.30981695652008057,
+    "best_real_scalar": 0.8840600848197937,
+    "relative_residual_after_best_scalar": 0.30907249450683594
+  },
+  {
+    "index": 62,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.28588882088661194,
+    "best_real_scalar": 0.8708176016807556,
+    "relative_residual_after_best_scalar": 0.2810656726360321
+  },
+  {
+    "index": 63,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.24933913350105286,
+    "best_real_scalar": 0.9074493646621704,
+    "relative_residual_after_best_scalar": 0.24721983075141907
+  },
+  {
+    "index": 64,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2883252203464508,
+    "best_real_scalar": 0.9362310171127319,
+    "relative_residual_after_best_scalar": 0.28764405846595764
+  },
+  {
+    "index": 65,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.28526610136032104,
+    "best_real_scalar": 0.9124179482460022,
+    "relative_residual_after_best_scalar": 0.2851916253566742
+  },
+  {
+    "index": 66,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2758183777332306,
+    "best_real_scalar": 0.9841187596321106,
+    "relative_residual_after_best_scalar": 0.2694552540779114
+  },
+  {
+    "index": 67,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.25266778469085693,
+    "best_real_scalar": 0.8959336280822754,
+    "relative_residual_after_best_scalar": 0.2488977313041687
+  },
+  {
+    "index": 68,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2549710273742676,
+    "best_real_scalar": 0.8722267150878906,
+    "relative_residual_after_best_scalar": 0.24524234235286713
+  },
+  {
+    "index": 69,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.31802356243133545,
+    "best_real_scalar": 0.8513714075088501,
+    "relative_residual_after_best_scalar": 0.31358179450035095
+  },
+  {
+    "index": 70,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2648358941078186,
+    "best_real_scalar": 0.9386764764785767,
+    "relative_residual_after_best_scalar": 0.26468104124069214
+  },
+  {
+    "index": 71,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2917981743812561,
+    "best_real_scalar": 0.9280670285224915,
+    "relative_residual_after_best_scalar": 0.2914801836013794
+  },
+  {
+    "index": 72,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2712101638317108,
+    "best_real_scalar": 0.8827041983604431,
+    "relative_residual_after_best_scalar": 0.26697275042533875
+  },
+  {
+    "index": 73,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2624762952327728,
+    "best_real_scalar": 0.9149506688117981,
+    "relative_residual_after_best_scalar": 0.26192256808280945
+  },
+  {
+    "index": 74,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.3122968077659607,
+    "best_real_scalar": 0.865566074848175,
+    "relative_residual_after_best_scalar": 0.30965426564216614
+  },
+  {
+    "index": 75,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2966580092906952,
+    "best_real_scalar": 0.8960084319114685,
+    "relative_residual_after_best_scalar": 0.29616817831993103
+  },
+  {
+    "index": 76,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2779669761657715,
+    "best_real_scalar": 0.8614127039909363,
+    "relative_residual_after_best_scalar": 0.2693803608417511
+  },
+  {
+    "index": 77,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2907447814941406,
+    "best_real_scalar": 0.8655903935432434,
+    "relative_residual_after_best_scalar": 0.28545188903808594
+  },
+  {
+    "index": 78,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2930809259414673,
+    "best_real_scalar": 0.9609292149543762,
+    "relative_residual_after_best_scalar": 0.28934523463249207
+  },
+  {
+    "index": 79,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.24117769300937653,
+    "best_real_scalar": 0.9129228591918945,
+    "relative_residual_after_best_scalar": 0.23920951783657074
+  },
+  {
+    "index": 80,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.27251192927360535,
+    "best_real_scalar": 0.9169201254844666,
+    "relative_residual_after_best_scalar": 0.2723548114299774
+  },
+  {
+    "index": 81,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2978718876838684,
+    "best_real_scalar": 0.8665299415588379,
+    "relative_residual_after_best_scalar": 0.2937544286251068
+  },
+  {
+    "index": 82,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2832508981227875,
+    "best_real_scalar": 0.8979684114456177,
+    "relative_residual_after_best_scalar": 0.28229179978370667
+  },
+  {
+    "index": 83,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.2735804617404938,
+    "best_real_scalar": 0.8634165525436401,
+    "relative_residual_after_best_scalar": 0.26474878191947937
+  },
+  {
+    "index": 84,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.27834564447402954,
+    "best_real_scalar": 0.8650137186050415,
+    "relative_residual_after_best_scalar": 0.2708882987499237
+  },
+  {
+    "index": 85,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.37240010499954224,
+    "best_real_scalar": 0.8793647885322571,
+    "relative_residual_after_best_scalar": 0.37191253900527954
+  },
+  {
+    "index": 86,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.28915897011756897,
+    "best_real_scalar": 0.8769012689590454,
+    "relative_residual_after_best_scalar": 0.28592151403427124
+  },
+  {
+    "index": 87,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.2917287051677704,
+    "best_real_scalar": 0.8978641629219055,
+    "relative_residual_after_best_scalar": 0.2911638617515564
+  },
+  {
+    "index": 88,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2741343080997467,
+    "best_real_scalar": 0.9331310987472534,
+    "relative_residual_after_best_scalar": 0.27400144934654236
+  },
+  {
+    "index": 89,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.3007872402667999,
+    "best_real_scalar": 0.9176450371742249,
+    "relative_residual_after_best_scalar": 0.300668865442276
+  },
+  {
+    "index": 90,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.24802266061306,
+    "best_real_scalar": 0.930291473865509,
+    "relative_residual_after_best_scalar": 0.2478758990764618
+  },
+  {
+    "index": 91,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.3489542603492737,
+    "best_real_scalar": 0.9309355616569519,
+    "relative_residual_after_best_scalar": 0.34488415718078613
+  },
+  {
+    "index": 92,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.3126002252101898,
+    "best_real_scalar": 0.908922016620636,
+    "relative_residual_after_best_scalar": 0.3125231862068176
+  },
+  {
+    "index": 93,
+    "kind": "points",
+    "normalized_normal_action_relative_difference": 0.30087873339653015,
+    "best_real_scalar": 0.8987910151481628,
+    "relative_residual_after_best_scalar": 0.3006652295589447
+  },
+  {
+    "index": 94,
+    "kind": "segments",
+    "normalized_normal_action_relative_difference": 0.2936646640300751,
+    "best_real_scalar": 0.9022266268730164,
+    "relative_residual_after_best_scalar": 0.2934102416038513
+  },
+  {
+    "index": 95,
+    "kind": "shapes",
+    "normalized_normal_action_relative_difference": 0.27846580743789673,
+    "best_real_scalar": 0.9249931573867798,
+    "relative_residual_after_best_scalar": 0.27845337986946106
+  }
+]

@@ -1,0 +1,65 @@
+seed: 20261205
+device: cuda:0
+output_dir: artifacts/nearfield_2d_run1
+geometry:
+  grid_size: 512
+  physical_shape:
+  - 200
+  - 407
+  range_m: 0.6143103952815643
+  frequency_hz: 78800000000.0
+  dx_m: 0.001
+  dz_m: 0.002
+  x_offset_m: -0.05
+  z_offset_m: 0.12
+  aperture: cylindrical
+  radius_m: 0.6
+  step_denominator: 3799.286865234375
+model:
+  phases: 9
+  features: 32
+  kernel_size: 3
+  threshold_init: 0.01
+  step_fraction_init: 0.5
+  initialization: identity_perturbed
+dataset:
+  counts:
+    train: 384
+    validation: 64
+    test: 96
+  seeds:
+    train: 2026120501
+    validation: 2026120502
+    test: 2026120503
+  roi_x_m:
+  - -0.2
+  - 0.15
+  roi_z_m:
+  - -0.1
+  - 0.3
+  kinds:
+  - points
+  - segments
+  - shapes
+  snr_db_range:
+  - 15.0
+  - 30.0
+  normalization: measured_adjoint_peak
+training:
+  epochs: 30
+  batch_size: 2
+  learning_rate: 0.0001
+  symmetry_weight: 0.001
+  shuffle_seed: 2026120504
+  early_stop_patience: 8
+  max_seconds: 14400
+  checkpoint_selection: minimum_validation_complex_nmse
+evaluation:
+  ista_iterations: 200
+  ista_lambda_relative: 0.01
+  plot_dynamic_range_db: 40
+hammer:
+  dataset_path: /home/superws/dataset/3DRIED/Hammer/Hammer (1)/output_rawdata.mat
+  rx_index: 0
+  matlab_range_bin: 17
+  readiness_dir: artifacts/nearfield_readiness

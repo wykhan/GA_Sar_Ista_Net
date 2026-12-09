@@ -1,0 +1,51 @@
+{
+  "status": "TRAINING_COMPLETED",
+  "completed_epochs": 30,
+  "best_epoch": 29,
+  "best_validation_complex_nmse": 0.08155481893845717,
+  "initial_validation": {
+    "overall": {
+      "count": 64,
+      "complex_nmse": 0.8283017948269844,
+      "complex_nmse_median": 0.7639032304286957,
+      "amplitude_nmse": 0.7723531015217304,
+      "amplitude_nmse_median": 0.7413732707500458,
+      "observed_relative_residual": 6.779043646529317,
+      "observed_relative_residual_median": 5.032895088195801
+    },
+    "by_kind": {
+      "points": {
+        "count": 22,
+        "complex_nmse": 0.7650915682315826,
+        "complex_nmse_median": 0.7493804693222046,
+        "amplitude_nmse": 0.7629433518106287,
+        "amplitude_nmse_median": 0.7472228407859802,
+        "observed_relative_residual": 3.2559244524348867,
+        "observed_relative_residual_median": 2.6545233726501465
+      },
+      "segments": {
+        "count": 21,
+        "complex_nmse": 0.787263966742016,
+        "complex_nmse_median": 0.766518771648407,
+        "amplitude_nmse": 0.7466699849991572,
+        "amplitude_nmse_median": 0.7320845723152161,
+        "observed_relative_residual": 6.860562216667902,
+        "observed_relative_residual_median": 5.830820560455322
+      },
+      "shapes": {
+        "count": 21,
+        "complex_nmse": 0.9355598602976117,
+        "complex_nmse_median": 0.7761374711990356,
+        "amplitude_nmse": 0.8078940510749817,
+        "amplitude_nmse_median": 0.7364356517791748,
+        "observed_relative_residual": 10.388411851156325,
+        "observed_relative_residual_median": 8.046276092529297
+      }
+    }
+  },
+  "model_parameters": 177156,
+  "training_seconds": 1384.9015483640833,
+  "checkpoint_sha256": "c8e3789e5e78798ae4a1cd8536231c14dfaf37e6cf4a803d4822e5503ac1d428",
+  "test_data_used": false,
+  "real_data_used_for_training": false
+}

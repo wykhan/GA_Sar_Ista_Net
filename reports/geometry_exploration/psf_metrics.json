@@ -1,0 +1,53 @@
+[
+  {
+    "pixel_zx": [
+      256,
+      256
+    ],
+    "planar_peak": 0.3702576756477356,
+    "cylindrical_peak": 0.3579387664794922,
+    "planar_peak_zx": [
+      256,
+      256
+    ],
+    "cylindrical_peak_zx": [
+      256,
+      256
+    ],
+    "magnitude_cosine": 0.9859553575515747
+  },
+  {
+    "pixel_zx": [
+      180,
+      160
+    ],
+    "planar_peak": 0.35359835624694824,
+    "cylindrical_peak": 0.34408658742904663,
+    "planar_peak_zx": [
+      180,
+      160
+    ],
+    "cylindrical_peak_zx": [
+      180,
+      160
+    ],
+    "magnitude_cosine": 0.9828148484230042
+  },
+  {
+    "pixel_zx": [
+      320,
+      390
+    ],
+    "planar_peak": 0.3582993745803833,
+    "cylindrical_peak": 0.35352587699890137,
+    "planar_peak_zx": [
+      320,
+      390
+    ],
+    "cylindrical_peak_zx": [
+      320,
+      390
+    ],
+    "magnitude_cosine": 0.9813235998153687
+  }
+]

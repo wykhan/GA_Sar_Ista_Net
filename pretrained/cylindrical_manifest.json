@@ -1,0 +1,25 @@
+{
+  "checkpoint_sha256": "c8e3789e5e78798ae4a1cd8536231c14dfaf37e6cf4a803d4822e5503ac1d428",
+  "model_state_sha256": "8776d6edc1b64c0012ef8e8facac39f3bea0743fe5677e84f7a6b21b6eb2482a",
+  "selected_epoch": 29,
+  "parameters": 177156,
+  "geometry": {
+    "grid_size": 512,
+    "physical_shape": [
+      200,
+      407
+    ],
+    "range_m": 0.6143103952815643,
+    "frequency_hz": 78800000000.0,
+    "dx_m": 0.001,
+    "dz_m": 0.002,
+    "x_offset_m": -0.05,
+    "z_offset_m": 0.12,
+    "aperture": "cylindrical",
+    "radius_m": 0.6,
+    "step_denominator": 3799.286865234375
+  },
+  "training": "384 train / 64 validation; from scratch; validation-only selection",
+  "completed_epochs": 30,
+  "source_checkpoint_unchanged": true
+}

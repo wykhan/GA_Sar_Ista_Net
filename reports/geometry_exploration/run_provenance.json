@@ -1,0 +1,112 @@
+{
+  "source_repository": "https://github.com/wykhan/sar-ista-net",
+  "source_commit": "7a5216b6b5002aae82e60e160216751513e30425",
+  "frozen_run": {
+    "audit_sha256": "c1f73ac24e4080c5fadea23f999e6b79f8795fe23794331eb048d88970a19999",
+    "audit_path": "outputs/geometry_audit_refined/audit.json",
+    "count": 96,
+    "geometries": [
+      "planar",
+      "cylindrical"
+    ],
+    "fista_iterations": 400,
+    "skip_classical": false,
+    "source_files": {
+      "run_geometry_experiment.py": "52598f808b5c8e8b3e14ca9190d73811520375e01c4cc5824c710aa0b3d61292",
+      "sar_ista_net/__init__.py": "ae79c88ad17fb1f06f118bc8f4ee89308f4f5d3604eae2b277203fd4db2a3573",
+      "sar_ista_net/cylindrical.py": "da0feedf6ce22afc65fa72d6e3fbab487180aa3b6c90d345315ca5f5fe993060",
+      "sar_ista_net/data.py": "708d164b36a7478540add9a40a76d4d15f988d485702db80f3405e795f5dee7e",
+      "sar_ista_net/geometry_experiment.py": "7ae4700bc38fa96b4a04b6115c603e5f0661af0c1d8d0c11f26c58c4b2fc43c2",
+      "sar_ista_net/metrics.py": "72d96bac67523af2a251e6e910793164ddf63e56382027c575c7c01ee7cd4902",
+      "sar_ista_net/model.py": "8e09d10c37355e691a70d4bc4a669dbc2d6fbce51742829b5d89a93b019c0a95",
+      "sar_ista_net/physics.py": "1865b2340a68afd7f5ba9ba7559f45dde996684153410d8d93c3b8e384c16e93",
+      "sar_ista_net/pipeline.py": "730dd21486c7fa7589d4f24fb1b5270d2df8570b7ad3c10ecd40eae680ef5f48",
+      "sar_ista_net/plotting.py": "a530165a6440eb2794d5cf7df84e380f91308a05a03b1653664a96de72e4260c",
+      "sar_ista_net/raw_io.py": "4bd04c3c4b734cd5ad8c10678dddc917e09a30007df0c198fbffac55299b2464",
+      "sar_ista_net/runtime.py": "6dfafd45705266a257fd9fe30a433d590bd3d703426d8f0ec911df243bff686e"
+    },
+    "matched_checkpoint_sha256": null
+  },
+  "matched_run": {
+    "audit_sha256": "c1f73ac24e4080c5fadea23f999e6b79f8795fe23794331eb048d88970a19999",
+    "audit_path": "outputs/geometry_audit_refined/audit.json",
+    "count": 96,
+    "geometries": [
+      "cylindrical"
+    ],
+    "fista_iterations": 400,
+    "skip_classical": false,
+    "source_files": {
+      "run_geometry_experiment.py": "52598f808b5c8e8b3e14ca9190d73811520375e01c4cc5824c710aa0b3d61292",
+      "sar_ista_net/__init__.py": "ae79c88ad17fb1f06f118bc8f4ee89308f4f5d3604eae2b277203fd4db2a3573",
+      "sar_ista_net/cylindrical.py": "da0feedf6ce22afc65fa72d6e3fbab487180aa3b6c90d345315ca5f5fe993060",
+      "sar_ista_net/data.py": "708d164b36a7478540add9a40a76d4d15f988d485702db80f3405e795f5dee7e",
+      "sar_ista_net/geometry_experiment.py": "7ae4700bc38fa96b4a04b6115c603e5f0661af0c1d8d0c11f26c58c4b2fc43c2",
+      "sar_ista_net/metrics.py": "72d96bac67523af2a251e6e910793164ddf63e56382027c575c7c01ee7cd4902",
+      "sar_ista_net/model.py": "8e09d10c37355e691a70d4bc4a669dbc2d6fbce51742829b5d89a93b019c0a95",
+      "sar_ista_net/physics.py": "1865b2340a68afd7f5ba9ba7559f45dde996684153410d8d93c3b8e384c16e93",
+      "sar_ista_net/pipeline.py": "730dd21486c7fa7589d4f24fb1b5270d2df8570b7ad3c10ecd40eae680ef5f48",
+      "sar_ista_net/plotting.py": "a530165a6440eb2794d5cf7df84e380f91308a05a03b1653664a96de72e4260c",
+      "sar_ista_net/raw_io.py": "4bd04c3c4b734cd5ad8c10678dddc917e09a30007df0c198fbffac55299b2464",
+      "sar_ista_net/runtime.py": "6dfafd45705266a257fd9fe30a433d590bd3d703426d8f0ec911df243bff686e"
+    },
+    "matched_checkpoint_sha256": "c8e3789e5e78798ae4a1cd8536231c14dfaf37e6cf4a803d4822e5503ac1d428"
+  },
+  "source_checkpoint": {
+    "checkpoint_sha256": "6941458c924ca4a37d0914767e1e387f2f62d1bc5646c02726fbc873626774f2",
+    "model_state_sha256": "1dd061770c237e6707590dd42c3d948d4514fca5313dc983e7fcc3692d42c636",
+    "selected_epoch": 29
+  },
+  "matched_checkpoint": {
+    "checkpoint_sha256": "c8e3789e5e78798ae4a1cd8536231c14dfaf37e6cf4a803d4822e5503ac1d428",
+    "model_state_sha256": "8776d6edc1b64c0012ef8e8facac39f3bea0743fe5677e84f7a6b21b6eb2482a",
+    "selected_epoch": 29
+  },
+  "training_source_sha256": {
+    "train.py": "526da4f5b4ed68ac5b3fa28c01019c4ffaa683df18276ca846c9836fcf1f0ace",
+    "sar_ista_net/__init__.py": "ae79c88ad17fb1f06f118bc8f4ee89308f4f5d3604eae2b277203fd4db2a3573",
+    "sar_ista_net/cylindrical.py": "cea1ca76f68fa81a82d9eea02ba0a799abad1ac643f4559bef2636ec484d7f8f",
+    "sar_ista_net/data.py": "708d164b36a7478540add9a40a76d4d15f988d485702db80f3405e795f5dee7e",
+    "sar_ista_net/metrics.py": "72d96bac67523af2a251e6e910793164ddf63e56382027c575c7c01ee7cd4902",
+    "sar_ista_net/model.py": "8e09d10c37355e691a70d4bc4a669dbc2d6fbce51742829b5d89a93b019c0a95",
+    "sar_ista_net/physics.py": "1865b2340a68afd7f5ba9ba7559f45dde996684153410d8d93c3b8e384c16e93",
+    "sar_ista_net/pipeline.py": "730dd21486c7fa7589d4f24fb1b5270d2df8570b7ad3c10ecd40eae680ef5f48",
+    "sar_ista_net/plotting.py": "a530165a6440eb2794d5cf7df84e380f91308a05a03b1653664a96de72e4260c",
+    "sar_ista_net/raw_io.py": "4bd04c3c4b734cd5ad8c10678dddc917e09a30007df0c198fbffac55299b2464",
+    "sar_ista_net/runtime.py": "6dfafd45705266a257fd9fe30a433d590bd3d703426d8f0ec911df243bff686e"
+  },
+  "release_source_sha256": {
+    "sar_ista_net/__init__.py": "ae79c88ad17fb1f06f118bc8f4ee89308f4f5d3604eae2b277203fd4db2a3573",
+    "sar_ista_net/cylindrical.py": "da0feedf6ce22afc65fa72d6e3fbab487180aa3b6c90d345315ca5f5fe993060",
+    "sar_ista_net/data.py": "708d164b36a7478540add9a40a76d4d15f988d485702db80f3405e795f5dee7e",
+    "sar_ista_net/geometry_experiment.py": "7ae4700bc38fa96b4a04b6115c603e5f0661af0c1d8d0c11f26c58c4b2fc43c2",
+    "sar_ista_net/metrics.py": "72d96bac67523af2a251e6e910793164ddf63e56382027c575c7c01ee7cd4902",
+    "sar_ista_net/model.py": "8e09d10c37355e691a70d4bc4a669dbc2d6fbce51742829b5d89a93b019c0a95",
+    "sar_ista_net/physics.py": "1865b2340a68afd7f5ba9ba7559f45dde996684153410d8d93c3b8e384c16e93",
+    "sar_ista_net/pipeline.py": "730dd21486c7fa7589d4f24fb1b5270d2df8570b7ad3c10ecd40eae680ef5f48",
+    "sar_ista_net/plotting.py": "a530165a6440eb2794d5cf7df84e380f91308a05a03b1653664a96de72e4260c",
+    "sar_ista_net/raw_io.py": "4bd04c3c4b734cd5ad8c10678dddc917e09a30007df0c198fbffac55299b2464",
+    "sar_ista_net/runtime.py": "6dfafd45705266a257fd9fe30a433d590bd3d703426d8f0ec911df243bff686e",
+    "evaluate.py": "09aa6da6339a282eea58b86aa425bea820ba30448a475901824586c5ec1ffe4a",
+    "geometry_audit.py": "045d52a1a7f54e115488c69aa797363ee7859360333ba04e7fedaf760913475f",
+    "geometry_diagnostics.py": "b371a2e1049d91743302dbbf1825c84da20337d0710a51f54b4843ff35a25371",
+    "infer.py": "769d59c0c644bdb0b2d18c73e607a1e58d263912ef7d8589a9e771cea9678697",
+    "reproduce_geometry.py": "e559be59af07e940012c73d6c5db098cf945e2cc185c3376f024b61913e75ae8",
+    "run_geometry_experiment.py": "e3f5ca4988524401a0dbc5295548caecfd9b0d0b7e3d00aa412f1924a0b0e687",
+    "summarize_geometry_experiment.py": "0d90d0a366e5d7c8b55008a5ff701ef5631f14f8483b9fda9631cb58c57d38b6",
+    "train.py": "526da4f5b4ed68ac5b3fa28c01019c4ffaa683df18276ca846c9836fcf1f0ace"
+  },
+  "environment": {
+    "python": "3.8.17",
+    "torch": "2.0.1+cu118",
+    "numpy": "1.23.5",
+    "h5py": "3.11.0",
+    "matplotlib": "3.7.2",
+    "PyYAML": "6.0.1",
+    "cuda_build": "11.8",
+    "device": "cuda:1",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "deterministic_algorithms": true,
+    "tf32": false
+  }
+}

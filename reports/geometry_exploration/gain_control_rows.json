@@ -1,0 +1,1082 @@
+[
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7452913522720337,
+    "complex_nmse": 0.5733370184898376,
+    "amplitude_nmse": 0.5728711485862732,
+    "observed_relative_residual": 0.7556459307670593
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7495653033256531,
+    "complex_nmse": 0.5951773524284363,
+    "amplitude_nmse": 0.589779794216156,
+    "observed_relative_residual": 0.7477512955665588
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7494068741798401,
+    "complex_nmse": 0.5792518854141235,
+    "amplitude_nmse": 0.5786990523338318,
+    "observed_relative_residual": 0.7608456611633301
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7495954036712646,
+    "complex_nmse": 0.595014214515686,
+    "amplitude_nmse": 0.5896872282028198,
+    "observed_relative_residual": 0.7493180632591248
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02227538451552391,
+    "amplitude_nmse": 0.020034711807966232,
+    "observed_relative_residual": 0.1644105464220047
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.07209119200706482,
+    "amplitude_nmse": 0.05083782598376274,
+    "observed_relative_residual": 0.23644740879535675
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02227538451552391,
+    "amplitude_nmse": 0.020034711807966232,
+    "observed_relative_residual": 0.1644105464220047
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.07209119200706482,
+    "amplitude_nmse": 0.05083782598376274,
+    "observed_relative_residual": 0.23644740879535675
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02227538451552391,
+    "amplitude_nmse": 0.020034711807966232,
+    "observed_relative_residual": 0.1644105464220047
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.07209119200706482,
+    "amplitude_nmse": 0.05083782598376274,
+    "observed_relative_residual": 0.23644740879535675
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02227538451552391,
+    "amplitude_nmse": 0.020034711807966232,
+    "observed_relative_residual": 0.1644105464220047
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.07209119200706482,
+    "amplitude_nmse": 0.05083782598376274,
+    "observed_relative_residual": 0.23644740879535675
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.8173694610595703,
+    "complex_nmse": 7.33517599105835,
+    "amplitude_nmse": 7.321393966674805,
+    "observed_relative_residual": 2.713905096054077
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.9807515144348145,
+    "complex_nmse": 8.211836814880371,
+    "amplitude_nmse": 8.128498077392578,
+    "observed_relative_residual": 3.0362284183502197
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.997622013092041,
+    "complex_nmse": 8.303925514221191,
+    "amplitude_nmse": 8.294933319091797,
+    "observed_relative_residual": 2.8999204635620117
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.9983816146850586,
+    "complex_nmse": 8.316778182983398,
+    "amplitude_nmse": 8.231819152832031,
+    "observed_relative_residual": 3.1805732250213623
+  },
+  {
+    "index": 0,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02227538451552391,
+    "amplitude_nmse": 0.020034711807966232,
+    "observed_relative_residual": 0.1644105464220047
+  },
+  {
+    "index": 1,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.07209119200706482,
+    "amplitude_nmse": 0.05083782598376274,
+    "observed_relative_residual": 0.23644740879535675
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7493473291397095,
+    "complex_nmse": 0.5683936476707458,
+    "amplitude_nmse": 0.5650437474250793,
+    "observed_relative_residual": 0.743876039981842
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7466703057289124,
+    "complex_nmse": 0.5660974979400635,
+    "amplitude_nmse": 0.5659293532371521,
+    "observed_relative_residual": 0.7453505992889404
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7496026754379272,
+    "complex_nmse": 0.5686200261116028,
+    "amplitude_nmse": 0.5653110146522522,
+    "observed_relative_residual": 0.746932327747345
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.749428391456604,
+    "complex_nmse": 0.5698796510696411,
+    "amplitude_nmse": 0.5697708129882812,
+    "observed_relative_residual": 0.7495930194854736
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.03106391243636608,
+    "amplitude_nmse": 0.017858179286122322,
+    "observed_relative_residual": 0.2248285412788391
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.006967568304389715,
+    "amplitude_nmse": 0.006533724255859852,
+    "observed_relative_residual": 0.1111832782626152
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.03106391243636608,
+    "amplitude_nmse": 0.017858179286122322,
+    "observed_relative_residual": 0.2248285412788391
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.006967568304389715,
+    "amplitude_nmse": 0.006533724255859852,
+    "observed_relative_residual": 0.1111832782626152
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.03106391243636608,
+    "amplitude_nmse": 0.017858179286122322,
+    "observed_relative_residual": 0.2248285412788391
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.006967568304389715,
+    "amplitude_nmse": 0.006533724255859852,
+    "observed_relative_residual": 0.1111832782626152
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.03106391243636608,
+    "amplitude_nmse": 0.017858179286122322,
+    "observed_relative_residual": 0.2248285412788391
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.006967568304389715,
+    "amplitude_nmse": 0.006533724255859852,
+    "observed_relative_residual": 0.1111832782626152
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.969412088394165,
+    "complex_nmse": 9.001263618469238,
+    "amplitude_nmse": 8.949737548828125,
+    "observed_relative_residual": 3.0406301021575928
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.8312134742736816,
+    "complex_nmse": 7.663492202758789,
+    "amplitude_nmse": 7.662416934967041,
+    "observed_relative_residual": 2.852886915206909
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.99841046333313,
+    "complex_nmse": 9.182605743408203,
+    "amplitude_nmse": 9.129813194274902,
+    "observed_relative_residual": 3.1994833946228027
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.99769926071167,
+    "complex_nmse": 8.601249694824219,
+    "amplitude_nmse": 8.599515914916992,
+    "observed_relative_residual": 3.033498764038086
+  },
+  {
+    "index": 2,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.03106391243636608,
+    "amplitude_nmse": 0.017858179286122322,
+    "observed_relative_residual": 0.2248285412788391
+  },
+  {
+    "index": 3,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.006967568304389715,
+    "amplitude_nmse": 0.006533724255859852,
+    "observed_relative_residual": 0.1111832782626152
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7496168613433838,
+    "complex_nmse": 0.5806495547294617,
+    "amplitude_nmse": 0.5769988298416138,
+    "observed_relative_residual": 0.7505006194114685
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.749173104763031,
+    "complex_nmse": 0.5622062683105469,
+    "amplitude_nmse": 0.5589989423751831,
+    "observed_relative_residual": 0.7437421679496765
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7496137619018555,
+    "complex_nmse": 0.5806047320365906,
+    "amplitude_nmse": 0.5769506096839905,
+    "observed_relative_residual": 0.7514882683753967
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7496232986450195,
+    "complex_nmse": 0.5627732276916504,
+    "amplitude_nmse": 0.5596216320991516,
+    "observed_relative_residual": 0.7464279532432556
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.04203971475362778,
+    "amplitude_nmse": 0.027447817847132683,
+    "observed_relative_residual": 0.1746838092803955
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02736291103065014,
+    "amplitude_nmse": 0.014783616177737713,
+    "observed_relative_residual": 0.2254399061203003
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.04203971475362778,
+    "amplitude_nmse": 0.027447817847132683,
+    "observed_relative_residual": 0.1746838092803955
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02736291103065014,
+    "amplitude_nmse": 0.014783616177737713,
+    "observed_relative_residual": 0.2254399061203003
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.04203971475362778,
+    "amplitude_nmse": 0.027447817847132683,
+    "observed_relative_residual": 0.1746838092803955
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02736291103065014,
+    "amplitude_nmse": 0.014783616177737713,
+    "observed_relative_residual": 0.2254399061203003
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.04203971475362778,
+    "amplitude_nmse": 0.027447817847132683,
+    "observed_relative_residual": 0.1746838092803955
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02736291103065014,
+    "amplitude_nmse": 0.014783616177737713,
+    "observed_relative_residual": 0.2254399061203003
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.983757972717285,
+    "complex_nmse": 8.552027702331543,
+    "amplitude_nmse": 8.49245548248291,
+    "observed_relative_residual": 3.0016777515411377
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.9628655910491943,
+    "complex_nmse": 9.258204460144043,
+    "amplitude_nmse": 9.208901405334473,
+    "observed_relative_residual": 3.070032835006714
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.9984545707702637,
+    "complex_nmse": 8.637822151184082,
+    "amplitude_nmse": 8.579479217529297,
+    "observed_relative_residual": 3.0677871704101562
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.998492956161499,
+    "complex_nmse": 9.484627723693848,
+    "amplitude_nmse": 9.434337615966797,
+    "observed_relative_residual": 3.208744525909424
+  },
+  {
+    "index": 4,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.04203971475362778,
+    "amplitude_nmse": 0.027447817847132683,
+    "observed_relative_residual": 0.1746838092803955
+  },
+  {
+    "index": 5,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.02736291103065014,
+    "amplitude_nmse": 0.014783616177737713,
+    "observed_relative_residual": 0.2254399061203003
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7459129095077515,
+    "complex_nmse": 0.5531757473945618,
+    "amplitude_nmse": 0.5525597929954529,
+    "observed_relative_residual": 0.7331135272979736
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7478435635566711,
+    "complex_nmse": 0.6394421458244324,
+    "amplitude_nmse": 0.6304669976234436,
+    "observed_relative_residual": 0.7447383403778076
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7494431138038635,
+    "complex_nmse": 0.5584225058555603,
+    "amplitude_nmse": 0.5578926205635071,
+    "observed_relative_residual": 0.7376658916473389
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7495564222335815,
+    "complex_nmse": 0.6405920386314392,
+    "amplitude_nmse": 0.6319485902786255,
+    "observed_relative_residual": 0.7559468746185303
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.011913562193512917,
+    "amplitude_nmse": 0.009805717505514622,
+    "observed_relative_residual": 0.15322351455688477
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.14325161278247833,
+    "amplitude_nmse": 0.10875384509563446,
+    "observed_relative_residual": 0.2947496771812439
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.011913562193512917,
+    "amplitude_nmse": 0.009805717505514622,
+    "observed_relative_residual": 0.15322351455688477
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.14325161278247833,
+    "amplitude_nmse": 0.10875384509563446,
+    "observed_relative_residual": 0.2947496771812439
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.011913562193512917,
+    "amplitude_nmse": 0.009805717505514622,
+    "observed_relative_residual": 0.15322351455688477
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.14325161278247833,
+    "amplitude_nmse": 0.10875384509563446,
+    "observed_relative_residual": 0.2947496771812439
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.011913562193512917,
+    "amplitude_nmse": 0.009805717505514622,
+    "observed_relative_residual": 0.15322351455688477
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.14325161278247833,
+    "amplitude_nmse": 0.10875384509563446,
+    "observed_relative_residual": 0.2947496771812439
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.8118607997894287,
+    "complex_nmse": 8.309446334838867,
+    "amplitude_nmse": 8.303085327148438,
+    "observed_relative_residual": 3.022061347961426
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.9168145656585693,
+    "complex_nmse": 6.4286580085754395,
+    "amplitude_nmse": 6.298964023590088,
+    "observed_relative_residual": 2.764242649078369
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.9977686405181885,
+    "complex_nmse": 9.434009552001953,
+    "amplitude_nmse": 9.425589561462402,
+    "observed_relative_residual": 3.2495713233947754
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.998225688934326,
+    "complex_nmse": 6.825331211090088,
+    "amplitude_nmse": 6.6874165534973145,
+    "observed_relative_residual": 3.1707420349121094
+  },
+  {
+    "index": 6,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.011913562193512917,
+    "amplitude_nmse": 0.009805717505514622,
+    "observed_relative_residual": 0.15322351455688477
+  },
+  {
+    "index": 7,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.14325161278247833,
+    "amplitude_nmse": 0.10875384509563446,
+    "observed_relative_residual": 0.2947496771812439
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7480735778808594,
+    "complex_nmse": 0.6908202171325684,
+    "amplitude_nmse": 0.6484893560409546,
+    "observed_relative_residual": 0.7598056197166443
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7437388896942139,
+    "complex_nmse": 0.5514327883720398,
+    "amplitude_nmse": 0.5512971878051758,
+    "observed_relative_residual": 0.7397764921188354
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7494499087333679,
+    "complex_nmse": 0.6919649243354797,
+    "amplitude_nmse": 0.6501301527023315,
+    "observed_relative_residual": 0.7680632472038269
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7494249939918518,
+    "complex_nmse": 0.559681236743927,
+    "amplitude_nmse": 0.5595999956130981,
+    "observed_relative_residual": 0.747215986251831
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.3298916518688202,
+    "amplitude_nmse": 0.16285355389118195,
+    "observed_relative_residual": 0.5556202530860901
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.003819746198132634,
+    "amplitude_nmse": 0.0034965970553457737,
+    "observed_relative_residual": 0.11512104421854019
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.3298916518688202,
+    "amplitude_nmse": 0.16285355389118195,
+    "observed_relative_residual": 0.5556202530860901
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.003819746198132634,
+    "amplitude_nmse": 0.0034965970553457737,
+    "observed_relative_residual": 0.11512104421854019
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.3298916518688202,
+    "amplitude_nmse": 0.16285355389118195,
+    "observed_relative_residual": 0.5556202530860901
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.003819746198132634,
+    "amplitude_nmse": 0.0034965970553457737,
+    "observed_relative_residual": 0.11512104421854019
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.3298916518688202,
+    "amplitude_nmse": 0.16285355389118195,
+    "observed_relative_residual": 0.5556202530860901
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.003819746198132634,
+    "amplitude_nmse": 0.0034965970553457737,
+    "observed_relative_residual": 0.11512104421854019
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.915398597717285,
+    "complex_nmse": 6.8758063316345215,
+    "amplitude_nmse": 6.226369380950928,
+    "observed_relative_residual": 2.986966371536255
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.7230143547058105,
+    "complex_nmse": 7.5858154296875,
+    "amplitude_nmse": 7.585090637207031,
+    "observed_relative_residual": 2.7688536643981934
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.9977986812591553,
+    "complex_nmse": 7.2633514404296875,
+    "amplitude_nmse": 6.595498085021973,
+    "observed_relative_residual": 3.6436870098114014
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.9976916313171387,
+    "complex_nmse": 9.188018798828125,
+    "amplitude_nmse": 9.186726570129395,
+    "observed_relative_residual": 3.074596643447876
+  },
+  {
+    "index": 8,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.3298916518688202,
+    "amplitude_nmse": 0.16285355389118195,
+    "observed_relative_residual": 0.5556202530860901
+  },
+  {
+    "index": 9,
+    "kind": "points",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.003819746198132634,
+    "amplitude_nmse": 0.0034965970553457737,
+    "observed_relative_residual": 0.11512104421854019
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7494149208068848,
+    "complex_nmse": 0.6569728255271912,
+    "amplitude_nmse": 0.6410430669784546,
+    "observed_relative_residual": 0.7632346749305725
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "direct",
+    "deviation_from_original": 0.7489234209060669,
+    "complex_nmse": 0.5795648694038391,
+    "amplitude_nmse": 0.5730257630348206,
+    "observed_relative_residual": 0.7407571077346802
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.74958735704422,
+    "complex_nmse": 0.6569101214408875,
+    "amplitude_nmse": 0.6410422921180725,
+    "observed_relative_residual": 0.7658034563064575
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "step_only",
+    "deviation_from_original": 0.7495743632316589,
+    "complex_nmse": 0.5803667902946472,
+    "amplitude_nmse": 0.573968231678009,
+    "observed_relative_residual": 0.7457422018051147
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.17212244868278503,
+    "amplitude_nmse": 0.10876051336526871,
+    "observed_relative_residual": 0.28128355741500854
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 0.5,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.058140069246292114,
+    "amplitude_nmse": 0.03260049596428871,
+    "observed_relative_residual": 0.19262118637561798
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.17212244868278503,
+    "amplitude_nmse": 0.10876051336526871,
+    "observed_relative_residual": 0.28128355741500854
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "direct",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.058140069246292114,
+    "amplitude_nmse": 0.03260049596428871,
+    "observed_relative_residual": 0.19262118637561798
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.17212244868278503,
+    "amplitude_nmse": 0.10876051336526871,
+    "observed_relative_residual": 0.28128355741500854
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "step_only",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.058140069246292114,
+    "amplitude_nmse": 0.03260049596428871,
+    "observed_relative_residual": 0.19262118637561798
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.17212244868278503,
+    "amplitude_nmse": 0.10876051336526871,
+    "observed_relative_residual": 0.28128355741500854
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 1.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.058140069246292114,
+    "amplitude_nmse": 0.03260049596428871,
+    "observed_relative_residual": 0.19262118637561798
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.973686456680298,
+    "complex_nmse": 6.246275424957275,
+    "amplitude_nmse": 5.993499755859375,
+    "observed_relative_residual": 2.8434104919433594
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "direct",
+    "deviation_from_original": 2.9482460021972656,
+    "complex_nmse": 8.673377990722656,
+    "amplitude_nmse": 8.574577331542969,
+    "observed_relative_residual": 3.0232834815979004
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.998349189758301,
+    "complex_nmse": 6.362974643707275,
+    "amplitude_nmse": 6.109636306762695,
+    "observed_relative_residual": 2.996833086013794
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "step_only",
+    "deviation_from_original": 2.9982972145080566,
+    "complex_nmse": 8.970462799072266,
+    "amplitude_nmse": 8.868359565734863,
+    "observed_relative_residual": 3.1735048294067383
+  },
+  {
+    "index": 10,
+    "kind": "segments",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.17212244868278503,
+    "amplitude_nmse": 0.10876051336526871,
+    "observed_relative_residual": 0.28128355741500854
+  },
+  {
+    "index": 11,
+    "kind": "shapes",
+    "gain": 2.0,
+    "method": "full_normalization",
+    "deviation_from_original": 0.0,
+    "complex_nmse": 0.058140069246292114,
+    "amplitude_nmse": 0.03260049596428871,
+    "observed_relative_residual": 0.19262118637561798
+  }
+]

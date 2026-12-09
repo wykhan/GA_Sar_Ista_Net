@@ -1,0 +1,20 @@
+{
+  "correct_cylindrical_physics": {
+    "count": 12,
+    "complex_nmse": 0.07868524667962144,
+    "complex_nmse_median": 0.036160046234726906,
+    "amplitude_nmse": 0.04814022046048194,
+    "amplitude_nmse_median": 0.02475749608129263,
+    "observed_relative_residual": 0.21402594447135925,
+    "observed_relative_residual_median": 0.18984010815620422
+  },
+  "wrong_planar_physics": {
+    "count": 12,
+    "complex_nmse": 1.3521541357040405,
+    "complex_nmse_median": 1.4092957377433777,
+    "amplitude_nmse": 1.2581025610367458,
+    "amplitude_nmse_median": 1.2606029510498047,
+    "observed_relative_residual": 1.1660091479619343,
+    "observed_relative_residual_median": 1.1841121912002563
+  }
+}

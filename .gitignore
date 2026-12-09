@@ -12,5 +12,7 @@ data/
 # 仅显式保留发布权重和小型数值回归基准；不提交训练数据/实测回波。
 *.pt
 !pretrained/ista_net_2d.pt
+!pretrained/cylindrical_matched.pt
 *.npz
 !tests/fixtures/original_outputs.npz
+!reports/geometry_exploration/representative_pairs.npz

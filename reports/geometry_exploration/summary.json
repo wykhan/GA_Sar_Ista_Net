@@ -1,0 +1,442 @@
+{
+  "cylindrical/fista": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.18543670941532278,
+      "complex_nmse_median": 0.19612450897693634,
+      "amplitude_nmse": 0.15490463958121836,
+      "amplitude_nmse_median": 0.14513342827558517,
+      "observed_relative_residual": 0.11462752101942897,
+      "observed_relative_residual_median": 0.11284744367003441
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.25559006724506617,
+        "complex_nmse_median": 0.2624019980430603,
+        "amplitude_nmse": 0.2555838646367192,
+        "amplitude_nmse_median": 0.2624003291130066,
+        "observed_relative_residual": 0.12674064561724663,
+        "observed_relative_residual_median": 0.11964402347803116
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.16719924856442958,
+        "complex_nmse_median": 0.15033338218927383,
+        "amplitude_nmse": 0.12390895746648312,
+        "amplitude_nmse_median": 0.10997099056839943,
+        "observed_relative_residual": 0.11289781588129699,
+        "observed_relative_residual_median": 0.10510671883821487
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.13352081243647262,
+        "complex_nmse_median": 0.08121154457330704,
+        "amplitude_nmse": 0.08522109664045274,
+        "amplitude_nmse_median": 0.05681516416370869,
+        "observed_relative_residual": 0.10424410155974329,
+        "observed_relative_residual_median": 0.10114797204732895
+      }
+    }
+  },
+  "cylindrical/frozen_L_compensation": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.0963228223627084,
+      "complex_nmse_median": 0.046542489901185036,
+      "amplitude_nmse": 0.06207958126469748,
+      "amplitude_nmse_median": 0.03064769133925438,
+      "observed_relative_residual": 0.2089246311224997,
+      "observed_relative_residual_median": 0.18823693692684174
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.011958348324696999,
+        "complex_nmse_median": 0.008236812427639961,
+        "amplitude_nmse": 0.01089315354329301,
+        "amplitude_nmse_median": 0.007462173001840711,
+        "observed_relative_residual": 0.12874191673472524,
+        "observed_relative_residual_median": 0.1236303374171257
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.12729504180606455,
+        "complex_nmse_median": 0.11956294253468513,
+        "amplitude_nmse": 0.08580396207980812,
+        "amplitude_nmse_median": 0.07814669981598854,
+        "observed_relative_residual": 0.2306236196309328,
+        "observed_relative_residual_median": 0.22636176645755768
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.14971507695736364,
+        "complex_nmse_median": 0.07404349371790886,
+        "amplitude_nmse": 0.08954162817099132,
+        "amplitude_nmse_median": 0.04137435555458069,
+        "observed_relative_residual": 0.26740835700184107,
+        "observed_relative_residual_median": 0.20057300478219986
+      }
+    }
+  },
+  "cylindrical/frozen_direct": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.09633880315838421,
+      "complex_nmse_median": 0.04654879868030548,
+      "amplitude_nmse": 0.06208992749937655,
+      "amplitude_nmse_median": 0.030654536560177803,
+      "observed_relative_residual": 0.20934885398795208,
+      "observed_relative_residual_median": 0.18836559355258942
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.011965557339863153,
+        "complex_nmse_median": 0.008272464387118816,
+        "amplitude_nmse": 0.010897529384237714,
+        "amplitude_nmse_median": 0.007465690141543746,
+        "observed_relative_residual": 0.1288169187027961,
+        "observed_relative_residual_median": 0.12367987632751465
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.12731004902161658,
+        "complex_nmse_median": 0.11957823857665062,
+        "amplitude_nmse": 0.08581481728469953,
+        "amplitude_nmse_median": 0.07815705239772797,
+        "observed_relative_residual": 0.23109363578259945,
+        "observed_relative_residual_median": 0.22692151367664337
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.14974080311367288,
+        "complex_nmse_median": 0.0740596167743206,
+        "amplitude_nmse": 0.0895574358291924,
+        "amplitude_nmse_median": 0.04138623736798763,
+        "observed_relative_residual": 0.26813600747846067,
+        "observed_relative_residual_median": 0.20114264637231827
+      }
+    }
+  },
+  "cylindrical/frozen_full_normalization": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.09655356802492558,
+      "complex_nmse_median": 0.046819040551781654,
+      "amplitude_nmse": 0.06177914843768425,
+      "amplitude_nmse_median": 0.030358897522091866,
+      "observed_relative_residual": 0.21245549603675803,
+      "observed_relative_residual_median": 0.19333630800247192
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.012272851759917103,
+        "complex_nmse_median": 0.008713680785149336,
+        "amplitude_nmse": 0.01119112298329128,
+        "amplitude_nmse_median": 0.007752335863187909,
+        "observed_relative_residual": 0.13184066442772746,
+        "observed_relative_residual_median": 0.12613052874803543
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.12689766415860504,
+        "complex_nmse_median": 0.11905799806118011,
+        "amplitude_nmse": 0.08476299588801339,
+        "amplitude_nmse_median": 0.07699932530522346,
+        "observed_relative_residual": 0.2333246418274939,
+        "observed_relative_residual_median": 0.22799457609653473
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.1504901881562546,
+        "complex_nmse_median": 0.07470107451081276,
+        "amplitude_nmse": 0.08938332644174807,
+        "amplitude_nmse_median": 0.04152517020702362,
+        "observed_relative_residual": 0.2722011818550527,
+        "observed_relative_residual_median": 0.20387811213731766
+      }
+    }
+  },
+  "cylindrical/matched_network": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.09741061920431093,
+      "complex_nmse_median": 0.045092951506376266,
+      "amplitude_nmse": 0.0640247540607864,
+      "amplitude_nmse_median": 0.02862587571144104,
+      "observed_relative_residual": 0.21219827118329704,
+      "observed_relative_residual_median": 0.19057518243789673
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.011327267577144084,
+        "complex_nmse_median": 0.00743505940772593,
+        "amplitude_nmse": 0.010349670128562138,
+        "amplitude_nmse_median": 0.006140410201624036,
+        "observed_relative_residual": 0.12773504271171987,
+        "observed_relative_residual_median": 0.11656611040234566
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.1262774042552337,
+        "complex_nmse_median": 0.11599524319171906,
+        "amplitude_nmse": 0.08499824529280886,
+        "amplitude_nmse_median": 0.07572522386908531,
+        "observed_relative_residual": 0.23362363642081618,
+        "observed_relative_residual_median": 0.2264467254281044
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.154627185780555,
+        "complex_nmse_median": 0.07212084345519543,
+        "amplitude_nmse": 0.09672634676098824,
+        "amplitude_nmse_median": 0.04106769151985645,
+        "observed_relative_residual": 0.27523613441735506,
+        "observed_relative_residual_median": 0.20630786567926407
+      }
+    }
+  },
+  "cylindrical/matched_network_L_compensation": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.09739571672374343,
+      "complex_nmse_median": 0.04507877118885517,
+      "amplitude_nmse": 0.06401633494836763,
+      "amplitude_nmse_median": 0.028618818148970604,
+      "observed_relative_residual": 0.21176851517520845,
+      "observed_relative_residual_median": 0.1903645023703575
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.01131937223181012,
+        "complex_nmse_median": 0.007440192857757211,
+        "amplitude_nmse": 0.010344005111619481,
+        "amplitude_nmse_median": 0.006139750592410564,
+        "observed_relative_residual": 0.1276622775476426,
+        "observed_relative_residual_median": 0.1164228543639183
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.12626056058797985,
+        "complex_nmse_median": 0.11597824841737747,
+        "amplitude_nmse": 0.08498785906704143,
+        "amplitude_nmse_median": 0.07571612298488617,
+        "observed_relative_residual": 0.23314050026237965,
+        "observed_relative_residual_median": 0.22618243098258972
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.15460721735144034,
+        "complex_nmse_median": 0.07210433669388294,
+        "amplitude_nmse": 0.09671714066644199,
+        "amplitude_nmse_median": 0.04105877876281738,
+        "observed_relative_residual": 0.2745027677156031,
+        "observed_relative_residual_median": 0.20535805821418762
+      }
+    }
+  },
+  "planar/fista": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.18318318338909498,
+      "complex_nmse_median": 0.19313080608844757,
+      "amplitude_nmse": 0.15313685339060612,
+      "amplitude_nmse_median": 0.14876773208379745,
+      "observed_relative_residual": 0.11590360295182715,
+      "observed_relative_residual_median": 0.11377308517694473
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.25326841068454087,
+        "complex_nmse_median": 0.25892020761966705,
+        "amplitude_nmse": 0.2532633333466947,
+        "amplitude_nmse_median": 0.25891971588134766,
+        "observed_relative_residual": 0.12590155960060656,
+        "observed_relative_residual_median": 0.11936889961361885
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.1643758969148621,
+        "complex_nmse_median": 0.14442308992147446,
+        "amplitude_nmse": 0.12176465860102326,
+        "amplitude_nmse_median": 0.10562759265303612,
+        "observed_relative_residual": 0.11523214750923216,
+        "observed_relative_residual_median": 0.1075478233397007
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.13190524256788194,
+        "complex_nmse_median": 0.07672274857759476,
+        "amplitude_nmse": 0.0843825682241004,
+        "amplitude_nmse_median": 0.05526037514209747,
+        "observed_relative_residual": 0.10657710174564272,
+        "observed_relative_residual_median": 0.10420847684144974
+      }
+    }
+  },
+  "planar/frozen_L_compensation": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.09558119992895324,
+      "complex_nmse_median": 0.041239846497774124,
+      "amplitude_nmse": 0.06239945978692655,
+      "amplitude_nmse_median": 0.028168732300400734,
+      "observed_relative_residual": 0.21909228758886456,
+      "observed_relative_residual_median": 0.19510908424854279
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.010574176598311169,
+        "complex_nmse_median": 0.007507744012400508,
+        "amplitude_nmse": 0.009423513365618419,
+        "amplitude_nmse_median": 0.005861112615093589,
+        "observed_relative_residual": 0.12430764362215996,
+        "observed_relative_residual_median": 0.11461631208658218
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.12488877633586526,
+        "complex_nmse_median": 0.11514715477824211,
+        "amplitude_nmse": 0.08424558222759515,
+        "amplitude_nmse_median": 0.07654507458209991,
+        "observed_relative_residual": 0.24274775618687272,
+        "observed_relative_residual_median": 0.24079932272434235
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.15128064685268328,
+        "complex_nmse_median": 0.06657950952649117,
+        "amplitude_nmse": 0.09352928376756608,
+        "amplitude_nmse_median": 0.04038834199309349,
+        "observed_relative_residual": 0.290221462957561,
+        "observed_relative_residual_median": 0.21591592580080032
+      }
+    }
+  },
+  "planar/frozen_direct": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.09558119992895324,
+      "complex_nmse_median": 0.041239846497774124,
+      "amplitude_nmse": 0.06239945978692655,
+      "amplitude_nmse_median": 0.028168732300400734,
+      "observed_relative_residual": 0.21909228758886456,
+      "observed_relative_residual_median": 0.19510908424854279
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.010574176598311169,
+        "complex_nmse_median": 0.007507744012400508,
+        "amplitude_nmse": 0.009423513365618419,
+        "amplitude_nmse_median": 0.005861112615093589,
+        "observed_relative_residual": 0.12430764362215996,
+        "observed_relative_residual_median": 0.11461631208658218
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.12488877633586526,
+        "complex_nmse_median": 0.11514715477824211,
+        "amplitude_nmse": 0.08424558222759515,
+        "amplitude_nmse_median": 0.07654507458209991,
+        "observed_relative_residual": 0.24274775618687272,
+        "observed_relative_residual_median": 0.24079932272434235
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.15128064685268328,
+        "complex_nmse_median": 0.06657950952649117,
+        "amplitude_nmse": 0.09352928376756608,
+        "amplitude_nmse_median": 0.04038834199309349,
+        "observed_relative_residual": 0.290221462957561,
+        "observed_relative_residual_median": 0.21591592580080032
+      }
+    }
+  },
+  "planar/frozen_full_normalization": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.09558119992895324,
+      "complex_nmse_median": 0.041239846497774124,
+      "amplitude_nmse": 0.06239945978692655,
+      "amplitude_nmse_median": 0.028168732300400734,
+      "observed_relative_residual": 0.21909228758886456,
+      "observed_relative_residual_median": 0.19510908424854279
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.010574176598311169,
+        "complex_nmse_median": 0.007507744012400508,
+        "amplitude_nmse": 0.009423513365618419,
+        "amplitude_nmse_median": 0.005861112615093589,
+        "observed_relative_residual": 0.12430764362215996,
+        "observed_relative_residual_median": 0.11461631208658218
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.12488877633586526,
+        "complex_nmse_median": 0.11514715477824211,
+        "amplitude_nmse": 0.08424558222759515,
+        "amplitude_nmse_median": 0.07654507458209991,
+        "observed_relative_residual": 0.24274775618687272,
+        "observed_relative_residual_median": 0.24079932272434235
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.15128064685268328,
+        "complex_nmse_median": 0.06657950952649117,
+        "amplitude_nmse": 0.09352928376756608,
+        "amplitude_nmse_median": 0.04038834199309349,
+        "observed_relative_residual": 0.290221462957561,
+        "observed_relative_residual_median": 0.21591592580080032
+      }
+    }
+  },
+  "planar/rma": {
+    "overall": {
+      "count": 96,
+      "complex_nmse": 0.32883051041668904,
+      "complex_nmse_median": 0.29001960158348083,
+      "amplitude_nmse": 0.2929953113004255,
+      "amplitude_nmse_median": 0.19354823231697083,
+      "observed_relative_residual": 0.1190317968915527,
+      "observed_relative_residual_median": 0.08303040638566017
+    },
+    "by_kind": {
+      "points": {
+        "count": 32,
+        "complex_nmse": 0.5954828094691038,
+        "complex_nmse_median": 0.5921586751937866,
+        "amplitude_nmse": 0.595476670190692,
+        "amplitude_nmse_median": 0.5921578705310822,
+        "observed_relative_residual": 0.20651189144700766,
+        "observed_relative_residual_median": 0.20404569059610367
+      },
+      "segments": {
+        "count": 32,
+        "complex_nmse": 0.22654243861325085,
+        "complex_nmse_median": 0.2209215611219406,
+        "amplitude_nmse": 0.17782787699252367,
+        "amplitude_nmse_median": 0.1703704670071602,
+        "observed_relative_residual": 0.07131654361728579,
+        "observed_relative_residual_median": 0.06605024635791779
+      },
+      "shapes": {
+        "count": 32,
+        "complex_nmse": 0.1644662831677124,
+        "complex_nmse_median": 0.10434065014123917,
+        "amplitude_nmse": 0.10568138671806082,
+        "amplitude_nmse_median": 0.07778871804475784,
+        "observed_relative_residual": 0.07926695561036468,
+        "observed_relative_residual_median": 0.053344644606113434
+      }
+    }
+  }
+}

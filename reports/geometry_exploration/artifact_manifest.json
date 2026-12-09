@@ -1,0 +1,126 @@
+{
+  "baseline_selection.json": {
+    "sha256": "8d6dad0c65714976e033b53be0b046da24c4e10eb5d20ae88be82eef5684874a",
+    "bytes": 1139
+  },
+  "freeze_check.json": {
+    "sha256": "f3f9a47f6382be4ab725de3fc75ebbbbf4603863d831dec9210b58663e03bb5c",
+    "bytes": 228
+  },
+  "gain_control.pdf": {
+    "sha256": "824f78fcfc3abeac55d47a28b1fd5f2cd147efe39257abebed083e0e776b7e45",
+    "bytes": 16271
+  },
+  "gain_control.png": {
+    "sha256": "115af8c0b21c48a24aba5972ecef29bb68b5b909fb326f9c220ae948ef0d48d2",
+    "bytes": 70428
+  },
+  "gain_control_rows.json": {
+    "sha256": "5096353201b0de2be12a02d97c6dd89a1b105d6e99ec17930bc0f601c911b9ee",
+    "bytes": 29444
+  },
+  "gain_control_summary.json": {
+    "sha256": "2f76dfe01ed85538d84fa373e3122780cdbfa35f8fb1cdd40068ba7173411a2a",
+    "bytes": 3488
+  },
+  "geometry.pdf": {
+    "sha256": "8dc8f70169f3f7556ed3fbdc70f54c8e598131c9e7410d6266d5e0124b650543",
+    "bytes": 22070
+  },
+  "geometry.png": {
+    "sha256": "070247b7341f0323041b17748dcd77d53882cf7c8a807b0ae8de7fd0bbd05e53",
+    "bytes": 234126
+  },
+  "matched_training_config.yaml": {
+    "sha256": "8e56485434c1bc783d7f873882ed188b8c7fd67f7d79a1baf0f9e546355ab912",
+    "bytes": 1275
+  },
+  "matched_training_history.csv": {
+    "sha256": "8de7c295d84b6f3010d90811672ccf84cef815353f4a889891d0fb5b453ad8bc",
+    "bytes": 3686
+  },
+  "matched_training_summary.json": {
+    "sha256": "216096d499c576c19311ee2481602b250847e9ea00d512fa18ae2b6bf88f0233",
+    "bytes": 1855
+  },
+  "metrics.csv": {
+    "sha256": "129f5a5653d3af3721a62c9710b939c085e444d188f70e001f23311bd2e233b4",
+    "bytes": 263434
+  },
+  "metrics.json": {
+    "sha256": "dd3897d45fdbdefc88e084e0d99f1be868a04fb5d21e039a8fcb2b05331e0f7c",
+    "bytes": 573735
+  },
+  "normal_operator_diagnostics.json": {
+    "sha256": "be333d8e9121d2994617b5a92cbf8e41e7d008a66415cde217a400e08ed00f20",
+    "bytes": 21816
+  },
+  "operator_audit.json": {
+    "sha256": "c1f73ac24e4080c5fadea23f999e6b79f8795fe23794331eb048d88970a19999",
+    "bytes": 399070
+  },
+  "operator_diagnostics.pdf": {
+    "sha256": "70445660f0fcb5cf954cf13bca4f2b897152b2404d3a9bbe35d45d930a4321b9",
+    "bytes": 23359
+  },
+  "operator_diagnostics.png": {
+    "sha256": "4c29e61d4d4af2a69ec517142cbe7976bdefab7af80567c57de9b27f82380fd3",
+    "bytes": 178167
+  },
+  "paired_statistics.json": {
+    "sha256": "f7a805edcec65dba9cbe03efd1aa94fada73e3fc421933ef48e1792aaa6dfba1",
+    "bytes": 4681
+  },
+  "performance.pdf": {
+    "sha256": "c8e83c3baa19ea941aedb9e6e91403738dcc55656be98cbaae6771547d598703",
+    "bytes": 21833
+  },
+  "performance.png": {
+    "sha256": "0ec41a5eeef4bc4244393441bcd126b783c6788eb3395c391d019183c2f58818",
+    "bytes": 116913
+  },
+  "physics_negative_control_rows.json": {
+    "sha256": "a3610a9a149169d35d524efc15877db432c8a91511247e923d43fc5209229427",
+    "bytes": 4876
+  },
+  "physics_negative_control_summary.json": {
+    "sha256": "515040ad93e39435023ead8a306f6c2317214aebac3cef13736912e36ebc1402",
+    "bytes": 701
+  },
+  "psf_metrics.json": {
+    "sha256": "f228140acc8749906339a28613630515d8214b8aff7686710e7ff4145ef4bf43",
+    "bytes": 876
+  },
+  "reconstructions.pdf": {
+    "sha256": "0f53013d768d08ea7c1011357d3348cabd1d18fc38d5615289d3232120b43d7d",
+    "bytes": 50067
+  },
+  "reconstructions.png": {
+    "sha256": "b22057d753cc128df7f88970d62d7103e97a06c8ed4cac73db301a1178b5d699",
+    "bytes": 163642
+  },
+  "report.md": {
+    "sha256": "37b85175a933cb368a0916d8182262d44ad09beb148f5f075504cd8f2b51c649",
+    "bytes": 9366
+  },
+  "representative_pairs.npz": {
+    "sha256": "7bd9457ffcedc3abe79fd5b485e4018c4e5ad84e33ac22224b313f9ea9cecf4f",
+    "bytes": 3720364
+  },
+  "run_provenance.json": {
+    "sha256": "76cc6b6724d201894542235a6abd054f442d579c32d61c781536758598628079",
+    "bytes": 7188
+  },
+  "solver_traces.json": {
+    "sha256": "d394cf897f218ab9d7ee07d8478c04fb922256fd3ef0c46aec05ddd31382de8e",
+    "bytes": 169009
+  },
+  "summary.json": {
+    "sha256": "90c088d8cc99521e26d20914199d6d790691bb4add927bddd2438315d3cc9378",
+    "bytes": 16785
+  },
+  "verification.txt": {
+    "sha256": "06223b85ec81ffa41222fdcd02bdfe639a367b8ff068b9ac66f9e9eff470ff23",
+    "bytes": 1674
+  }
+}

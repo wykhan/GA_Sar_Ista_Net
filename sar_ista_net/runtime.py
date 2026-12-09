@@ -74,7 +74,20 @@ def make_operator(config: dict, device: str, range_m: Optional[float] = None) ->
     }
     if range_m is not None:
         geometry["range_m"] = float(range_m)
-    return NearFieldOperator(**geometry, device=device)
+    aperture = geometry.pop("aperture", "planar")
+    denominator = geometry.pop("step_denominator", None)
+    if aperture == "cylindrical":
+        from .cylindrical import CylindricalOperator
+        operator = CylindricalOperator(**geometry, device=device)
+    elif aperture == "planar":
+        operator = NearFieldOperator(**geometry, device=device)
+    else:
+        raise ValueError("unknown aperture: " + aperture)
+    if denominator is not None:
+        if not np.isfinite(denominator) or denominator <= 0:
+            raise ValueError("step_denominator must be finite and positive")
+        operator.lipschitz_bound.fill_(float(denominator))
+    return operator
 
 
 def load_model(checkpoint: Path, device: str):

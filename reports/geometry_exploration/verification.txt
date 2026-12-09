@@ -1,0 +1,22 @@
+test_dense_adjoint_gradient_and_norm (test_cylindrical.CylindricalPhysicsTests) ... ok
+test_planar_limit_matches_original_forward_and_adjoint (test_cylindrical.CylindricalPhysicsTests) ... ok
+test_plane_wave_phase_at_physical_positions (test_cylindrical.CylindricalPhysicsTests) ... ok
+test_mat_adapter_fft_motion_serpentine_and_short_capture (test_export.ExportTests) ... ok
+test_original_frozen_implementation_parity (test_export.ExportTests)
+fixture 来自整理前实现；同时检查原始权重的文件/参数散列。 ... ok
+test_three_entry_points_train_infer_evaluate (test_export.ExportTests) ... ok
+test_fista_backtracking_and_step_context_restoration (test_geometry_experiment.ExperimentMechanismTests) ... ok
+test_full_normalization_preserves_whole_network_under_pure_gain (test_geometry_experiment.ExperimentMechanismTests) ... ok
+test_step_compensation_cancels_pure_operator_gain_in_gradient (test_geometry_experiment.ExperimentMechanismTests) ... ok
+test_invariant_to_scale_phase_and_pixel_order (test_metrics.ImageQualityTests) ... ok
+test_reference_metrics_preserve_energy_changes (test_metrics.ImageQualityTests) ... ok
+test_uniform_and_single_scatterer_limits (test_metrics.ImageQualityTests) ... ok
+test_zero_and_nonfinite_images_are_rejected (test_metrics.ImageQualityTests) ... ok
+test_dense_adjoint_and_autograd_complex128 (test_physics_training.NearFieldTests) ... ok
+test_every_phase_backprop_and_short_overfit (test_physics_training.NearFieldTests) ... ok
+test_labeled_splits_and_noise_normalization (test_physics_training.NearFieldTests) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 8.711s
+
+OK

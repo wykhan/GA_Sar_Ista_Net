@@ -1,0 +1,66 @@
+{
+  "planar": {
+    "validation_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "iterations": 200,
+    "candidates": [
+      {
+        "lambda_relative": 0.0001,
+        "validation_complex_nmse": 0.3430613651871681
+      },
+      {
+        "lambda_relative": 0.001,
+        "validation_complex_nmse": 0.3236917418738206
+      },
+      {
+        "lambda_relative": 0.01,
+        "validation_complex_nmse": 0.27908028351763886
+      }
+    ],
+    "selected_lambda_relative": 0.01
+  },
+  "cylindrical": {
+    "validation_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "iterations": 200,
+    "candidates": [
+      {
+        "lambda_relative": 0.0001,
+        "validation_complex_nmse": 0.33982308208942413
+      },
+      {
+        "lambda_relative": 0.001,
+        "validation_complex_nmse": 0.3211037013679743
+      },
+      {
+        "lambda_relative": 0.01,
+        "validation_complex_nmse": 0.27451403935750324
+      }
+    ],
+    "selected_lambda_relative": 0.01
+  }
+}

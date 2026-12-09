@@ -1,4 +1,18 @@
-# sar-ista-net
+# GA_Sar_Ista_Net
+
+基于 [sar-ista-net](https://github.com/wykhan/sar-ista-net) 的二维跨观测几何探索项目，
+完整继承源版本 `7a5216b` 的代码、权重、许可证及 Git 历史。
+研究竖直等效相位中心阵列分别沿水平直线/圆弧运动形成的平面/柱面孔径，
+首轮柱面半径0.6 m，采样200×407，目标仍为512×512二维平面。
+
+- [实验协议、E1/E2定义与复现命令](EXPERIMENT_PROTOCOL.md)
+- [科研实验报告、逐场景数据和对比图表](reports/geometry_exploration/report.md)
+- 新增入口：`geometry_audit.py`、`run_geometry_experiment.py`、`geometry_diagnostics.py`、
+  `summarize_geometry_experiment.py`；继承的网络实现和原发布权重保持不变。
+- 一键复现：`python reproduce_geometry.py --device cuda:0 --output outputs/reproduction`。
+
+柱面采用原离散角谱模型的几何延拓及真正伴随，代表有限角度柱面片段；
+没有新增实际多基地MIMO、完整人体/360°扫描或三维宽带成像。以下保留原二维项目的使用说明。
 
 独立的二维近场雷达复数成像项目：有标签仿真训练、原始回波推理，以及
 RMA / ISTA / ISTA-Net 统一评测。运行不依赖旧 SAP-ISTA-Net 或 3DRIED-Unfolding 工作区。
@@ -48,8 +62,8 @@ sar-ista-net/
 不需要 scipy、torchvision 或 notebook。测试使用标准库 unittest。
 
 ```bash
-git clone --branch main https://github.com/wykhan/sar-ista-net.git
-cd sar-ista-net
+git clone --branch main https://github.com/wykhan/GA_Sar_Ista_Net.git
+cd GA_Sar_Ista_Net
 conda activate ComplexValue
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v

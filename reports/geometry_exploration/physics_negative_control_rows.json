@@ -1,0 +1,170 @@
+[
+  {
+    "index": 0,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.023518161848187447,
+    "amplitude_nmse": 0.020345812663435936,
+    "observed_relative_residual": 0.1677273064851761
+  },
+  {
+    "index": 1,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.07593077421188354,
+    "amplitude_nmse": 0.053996551781892776,
+    "observed_relative_residual": 0.21290461719036102
+  },
+  {
+    "index": 0,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 0.9999953508377075,
+    "amplitude_nmse": 0.9999926686286926,
+    "observed_relative_residual": 0.9999991655349731
+  },
+  {
+    "index": 1,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.6101295948028564,
+    "amplitude_nmse": 1.572421908378601,
+    "observed_relative_residual": 1.3037863969802856
+  },
+  {
+    "index": 2,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.030230604112148285,
+    "amplitude_nmse": 0.016986295580863953,
+    "observed_relative_residual": 0.20280423760414124
+  },
+  {
+    "index": 3,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.008186806924641132,
+    "amplitude_nmse": 0.007774828001856804,
+    "observed_relative_residual": 0.11415298283100128
+  },
+  {
+    "index": 2,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.7728209495544434,
+    "amplitude_nmse": 1.631413221359253,
+    "observed_relative_residual": 1.3363932371139526
+  },
+  {
+    "index": 3,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 0.9999988079071045,
+    "amplitude_nmse": 0.9999927878379822,
+    "observed_relative_residual": 0.9999940395355225
+  },
+  {
+    "index": 4,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.04208948835730553,
+    "amplitude_nmse": 0.0272807739675045,
+    "observed_relative_residual": 0.1700793206691742
+  },
+  {
+    "index": 5,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.02713087573647499,
+    "amplitude_nmse": 0.01462438702583313,
+    "observed_relative_residual": 0.19704335927963257
+  },
+  {
+    "index": 4,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.4666014909744263,
+    "amplitude_nmse": 1.3475996255874634,
+    "observed_relative_residual": 1.2244330644607544
+  },
+  {
+    "index": 5,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.7215230464935303,
+    "amplitude_nmse": 1.4791302680969238,
+    "observed_relative_residual": 1.3121000528335571
+  },
+  {
+    "index": 6,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.023314984515309334,
+    "amplitude_nmse": 0.022234218195080757,
+    "observed_relative_residual": 0.18263685703277588
+  },
+  {
+    "index": 7,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.1516936868429184,
+    "amplitude_nmse": 0.11374762654304504,
+    "observed_relative_residual": 0.2602424919605255
+  },
+  {
+    "index": 6,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.0000046491622925,
+    "amplitude_nmse": 0.9999751448631287,
+    "observed_relative_residual": 1.0000061988830566
+  },
+  {
+    "index": 7,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.2178632020950317,
+    "amplitude_nmse": 1.1347202062606812,
+    "observed_relative_residual": 1.1056725978851318
+  },
+  {
+    "index": 8,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.321183979511261,
+    "amplitude_nmse": 0.15049077570438385,
+    "observed_relative_residual": 0.4764297902584076
+  },
+  {
+    "index": 9,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.007288413587957621,
+    "amplitude_nmse": 0.007032747846096754,
+    "observed_relative_residual": 0.12920847535133362
+  },
+  {
+    "index": 8,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.351989984512329,
+    "amplitude_nmse": 1.3200297355651855,
+    "observed_relative_residual": 1.1437913179397583
+  },
+  {
+    "index": 9,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 0.9999986886978149,
+    "amplitude_nmse": 0.9999918937683105,
+    "observed_relative_residual": 1.0000009536743164
+  },
+  {
+    "index": 10,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.17316783964633942,
+    "amplitude_nmse": 0.1089511513710022,
+    "observed_relative_residual": 0.27582991123199463
+  },
+  {
+    "index": 11,
+    "method": "correct_cylindrical_physics",
+    "complex_nmse": 0.06048734486103058,
+    "amplitude_nmse": 0.0342174768447876,
+    "observed_relative_residual": 0.17925198376178741
+  },
+  {
+    "index": 10,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.5958162546157837,
+    "amplitude_nmse": 1.4107871055603027,
+    "observed_relative_residual": 1.3271747827529907
+  },
+  {
+    "index": 11,
+    "method": "wrong_planar_physics",
+    "complex_nmse": 1.489107608795166,
+    "amplitude_nmse": 1.2011761665344238,
+    "observed_relative_residual": 1.2387579679489136
+  }
+]

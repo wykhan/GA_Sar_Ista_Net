@@ -1,0 +1,149 @@
+{
+  "seed": 20261209,
+  "bootstrap_replicates": 20000,
+  "stratification": "32 draws within each of points/segments/shapes",
+  "by_kind_seed": 20261209,
+  "by_kind_adjustment": "also report 98.333% percentile intervals (Bonferroni for 3 kinds)",
+  "comparisons": {
+    "E1": {
+      "first": "planar/frozen_direct",
+      "second": "cylindrical/frozen_direct",
+      "kind": null,
+      "mean_difference_second_minus_first": 0.0007576032294309698,
+      "mean_difference_ci95": [
+        -0.0005874027691485633,
+        0.0020254354189091863
+      ],
+      "relative_mean_change": 0.007926278703281664,
+      "relative_mean_change_ci95": [
+        -0.005535597316276092,
+        0.023741996011927682
+      ],
+      "second_better_scene_count": 35,
+      "second_worse_scene_count": 61,
+      "count": 96
+    },
+    "E2_step": {
+      "first": "cylindrical/frozen_direct",
+      "second": "cylindrical/frozen_L_compensation",
+      "kind": null,
+      "mean_difference_second_minus_first": -1.598079567581105e-05,
+      "mean_difference_ci95": [
+        -2.3878747045572372e-05,
+        -9.593890808905562e-06
+      ],
+      "relative_mean_change": -0.0001658811937859106,
+      "relative_mean_change_ci95": [
+        -0.00023628469618420522,
+        -0.00010626559471985655
+      ],
+      "second_better_scene_count": 79,
+      "second_worse_scene_count": 17,
+      "count": 96
+    },
+    "E2_full": {
+      "first": "cylindrical/frozen_direct",
+      "second": "cylindrical/frozen_full_normalization",
+      "kind": null,
+      "mean_difference_second_minus_first": 0.0002147648665413726,
+      "mean_difference_ci95": [
+        4.348163544514762e-05,
+        0.00038795086902609
+      ],
+      "relative_mean_change": 0.002229266500106908,
+      "relative_mean_change_ci95": [
+        0.0004263307584195963,
+        0.00436063216946728
+      ],
+      "second_better_scene_count": 39,
+      "second_worse_scene_count": 57,
+      "count": 96
+    },
+    "matched_training": {
+      "first": "cylindrical/frozen_direct",
+      "second": "cylindrical/matched_network",
+      "kind": null,
+      "mean_difference_second_minus_first": 0.0010718160459267285,
+      "mean_difference_ci95": [
+        -0.00019642157785709974,
+        0.0024872298989672883
+      ],
+      "relative_mean_change": 0.011125486416564856,
+      "relative_mean_change_ci95": [
+        -0.0024187918758500596,
+        0.02238069029748342
+      ],
+      "second_better_scene_count": 56,
+      "second_worse_scene_count": 40,
+      "count": 96
+    },
+    "E1_by_kind": {
+      "points": {
+        "first": "planar/frozen_direct",
+        "second": "cylindrical/frozen_direct",
+        "kind": "points",
+        "mean_difference_second_minus_first": 0.001391380741551984,
+        "mean_difference_ci95": [
+          0.00014595828470191917,
+          0.002989493786299135
+        ],
+        "relative_mean_change": 0.1315828923997926,
+        "relative_mean_change_ci95": [
+          0.014228999641242097,
+          0.27983994665755574
+        ],
+        "second_better_scene_count": 13,
+        "second_worse_scene_count": 19,
+        "count": 32,
+        "relative_mean_change_ci_bonferroni_3": [
+          -0.003808598826866405,
+          0.3189142825977474
+        ]
+      },
+      "segments": {
+        "first": "planar/frozen_direct",
+        "second": "cylindrical/frozen_direct",
+        "kind": "segments",
+        "mean_difference_second_minus_first": 0.002421272685751319,
+        "mean_difference_ci95": [
+          0.0011793442856287584,
+          0.003810426144627854
+        ],
+        "relative_mean_change": 0.019387432216004363,
+        "relative_mean_change_ci95": [
+          0.009579655695918987,
+          0.03114061170647566
+        ],
+        "second_better_scene_count": 9,
+        "second_worse_scene_count": 23,
+        "count": 32,
+        "relative_mean_change_ci_bonferroni_3": [
+          0.007739222271466228,
+          0.03410943658056901
+        ]
+      },
+      "shapes": {
+        "first": "planar/frozen_direct",
+        "second": "cylindrical/frozen_direct",
+        "kind": "shapes",
+        "mean_difference_second_minus_first": -0.0015398437390103936,
+        "mean_difference_ci95": [
+          -0.005118855999899097,
+          0.0016473215000587503
+        ],
+        "relative_mean_change": -0.010178722599658685,
+        "relative_mean_change_ci95": [
+          -0.027619489433305822,
+          0.013964623689943221
+        ],
+        "second_better_scene_count": 13,
+        "second_worse_scene_count": 19,
+        "count": 32,
+        "relative_mean_change_ci_bonferroni_3": [
+          -0.030950618903439142,
+          0.02013940673498004
+        ]
+      }
+    }
+  }
+}
